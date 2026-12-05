@@ -1,248 +1,57 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Kamalesh T</h1>
 
-<!-- Animated Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=250&section=header&text=Kamalesh%20Thirunavukkarasu&fontSize=45&fontColor=00F0FF&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20AI%20Engineer%20%7C%20Automation%20Expert&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<!-- Hero Typing Animation -->
-<a href="https://github.com/kamalesh57">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=800&color=00F0FF&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+Kamalesh;Full+Stack+Developer;AI+Engineer;n8n+Automation+Expert;Python+Developer;JavaScript+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
-</a>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/copperymarker/copperymarker/master/wave.gif" width="35" alt="waving hand"/>
-
-<p>
-  <img src="https://img.shields.io/badge/Status-Available%20for%20Work-00F0FF?style=for-the-badge&labelColor=0f0c29"/>
-  <img src="https://komarev.com/ghpvc/?username=kamalesh57&label=Profile%20Views&color=8A2BE2&style=for-the-badge"/>
-</p>
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🧊 About Me
-
-<table align="center">
-<tr>
-<td width="50%" valign="top">
-
-### 🚀 Currently Building
-Scalable full-stack applications and AI-powered automation systems
-
-### 🌱 Currently Learning
-LLM Engineering, Multi-Agent Systems, Advanced RAG Architectures
-
-### 💡 Interests
-AI Agents, Automation, Open Source, UI/UX, System Design
-
-</td>
-<td width="50%" valign="top">
-
-### 🎯 Goals
-Build impactful AI products used by thousands of developers
-
-### 📍 Location
-🌍 Coimbatore, Tamil Nadu
-
-### 💬 Ask Me About
-JavaScript, Python, n8n, Automation Workflows, Gen AI
-
-### ⚡ Fun Fact
-I debug code faster with Tea ☕ in hand
-
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
+## 📊 GitHub Stats & Trophies
 <p align="center">
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=kamaleshio"><img src="https://www.gitskins.com/api/section/stats?username=kamaleshio&theme=github-dark&mode=dark" alt="kamaleshio's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=kamaleshio&theme=nightowl&hide_border=true&cache_seconds=86400" alt="kamaleshio's GitHub Streak" width="49%" />
 </p>
 
-### Automation
 <p align="center">
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
+  <img src="https://www.gitskins.com/api/section/stack?username=kamaleshio&theme=github-dark&mode=dark" alt="Top Languages" />
 </p>
-
-### Databases
 <p align="center">
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://www.gitskins.com/api/section/stats?username=kamaleshio&theme=github-dark&mode=dark" alt="Kamalesh T's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=kamaleshio&theme=github-dark&mode=dark" alt="kamaleshio's Activity Graph" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+## 🛠️ Languages & Tools
 
----
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## 📊 GitHub Analytics
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=kamalesh57&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=8A2BE2&text_color=c9d1d9&count_private=true" width="48%"/>
-<img src="https://streak-stats.demolab.com/?user=kamalesh57&theme=tokyonight&hide_border=true&background=0D1117&ring=00F0FF&fire=8A2BE2&currStreakLabel=00F0FF" width="48%"/>
-</div>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamalesh57&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kamalesh57&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00F0FF&line=8A2BE2&point=00F0FF" width="48%"/>
-</div>
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=kamalesh57&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=7" width="100%"/>
-</div>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<!-- 🐍 Animated contribution snake — generated nightly by the GitHub Action in
-     .github/workflows/snake.yml. It needs to run at least once (Actions tab →
-     "Generate Snake" → Run workflow) before this image will render. -->
-<div align="center">
-<img src="https://raw.githubusercontent.com/kamalesh57/kamalesh57/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-</div>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
----
-
-## 🧠 LeetCode Analytics
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=kamaleshio&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=kamaleshio&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=kamaleshio&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-
-<img src="https://leetcard.jacoblin.cool/kamalesh-thirunavukkarasu-s?theme=dark&font=Baloo%202&ext=heatmap" width="90%"/>
-
-<br/><br/>
-
-<a href="https://leetcode.com/u/kamalesh-thirunavukkarasu-s/">
-  <img src="https://img.shields.io/badge/View%20Full%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
+  <!---->
 </div>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 📈 Skills Progress
-
-```text
-Python       ██████████████████████░░  60%
-n8n          ██████████████████████░░  52%
-C            ██████████████████░░░░░░  65%
-```
-
----
-
-## 💼 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🔹 Erode Hydraulics
-<img src="https://placehold.co/500x260/0f0c29/00F0FF?text=Erode+Hydraulics" width="100%"/>
-
-Business website for a hydraulic products company, built with a Node.js/Express backend and a Three.js + GSAP 3D immersive experience.
-
-`JavaScript` `Node.js` `Express` `Three.js` `GSAP`
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-00F0FF?style=for-the-badge&logo=vercel&logoColor=black)](https://erodehydralykis.web.app/)
-[![Repository](https://img.shields.io/badge/Repository-Add%20Link-lightgrey?style=for-the-badge&logo=github&logoColor=white)](#)
-
-</td>
-<td width="50%">
-
-### 🔹 AI Legal Assistant
-<img src="https://placehold.co/500x260/0f0c29/00F0FF?text=Project+Screenshot" width="100%"/>
-
-AI-powered legal research tool for Indian law that maps IPC/BNS sections, built on Next.js, n8n, and GPT-4o with a Supabase/pgvector backend.
-
-`Next.js` `n8n` `OpenAI GPT-4o` `Supabase`
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Add%20Link-lightgrey?style=for-the-badge&logo=vercel&logoColor=black)](#)
-[![Repository](https://img.shields.io/badge/Repository-Add%20Link-lightgrey?style=for-the-badge&logo=github&logoColor=white)](#)
-
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
----
-
-## 🎯 Current Focus
-
-<div align="center">
-
-| Status | Focus Area |
-|:---:|:---|
-| ✅ | Building AI Applications |
-| ✅ | Learning LLM Engineering |
-| ✅ | Open Source Contributions |
-| ✅ | Automation Workflows |
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamalesh-thirunavukkarasu-1150ab3b1)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kamalesh-thirunavukkarasu-s/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Add%20Link-lightgrey?style=for-the-badge&logo=vercel&logoColor=black)](#)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kamaleshthirurunavukkarasu23@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/i__am__kamalesh__?igsh=MTJ4cHhjcnZwZjh5Yw==)
-
-</div>
-
----
-
-## 👥 Community
-
-<div align="center">
-<img src="https://visitor-badge.laobi.icu/badge?page_id=kamalesh57.kamalesh57&color=00F0FF"/>
-<img src="https://img.shields.io/github/followers/kamalesh57?style=for-the-badge&color=8A2BE2&labelColor=0f0c29"/>
-<img src="https://img.shields.io/github/stars/kamalesh57?style=for-the-badge&color=00F0FF&labelColor=0f0c29"/>
-</div>
-
----
-
-## 💭 Random Dev Quote
-
-<div align="center">
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark"/>
-</div>
-
----
-
-## ☕ Support Me
-
-<div align="center">
-
-[![Buy Me a Tea](https://img.shields.io/badge/Buy%20Me%20a%20Tea-Add%20Link-lightgrey?style=for-the-badge&logo=buymeacoffee&logoColor=black)](#)
-
-</div>
-
----
-
-<div align="center">
-
-### Thanks for visiting my profile ❤️
-
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
-</div>
+<p align="center"><sub>Kamalesh T · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=kamaleshio">GitSkins</a></sub></p>
